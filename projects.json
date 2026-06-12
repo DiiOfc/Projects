@@ -1,0 +1,18 @@
+{
+  "projects": [
+    {
+      "name": "Codeify",
+      "description": "Minimal Code Snippets",
+      "image": "https://placehold.co/800x600/3b82f6/ffffff?text=Codeify",
+      "url": "https://codeify.syash.dev",
+      "language": "TypeScript"
+    },
+    {
+      "name": "Cam-Studio",
+      "description": "Capture Every Moment",
+      "image": "https://placehold.co/800x600/3b82f6/ffffff?text=Cam-Studio",
+      "url": "https://camstudio.vercel.app/",
+      "language": "TypeScript"
+    }
+  ]
+}
